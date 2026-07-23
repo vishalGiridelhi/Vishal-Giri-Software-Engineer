@@ -1,0 +1,226 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+V\begin{center}
+    {\Huge \scshape  Vishal Giri} \\ \vspace{1pt}
+    Delhi, India \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91-9650714244 ~ \href{mailto:x@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{vishalgiridev@gmail.com}} ~ 
+    \href{https://linkedin.com/in//}{\raisebox{-0.2\height}\faLinkedin\ \underline{https://www.linkedin.com/in/vishal-giri-5b59b5215/}}  ~
+    \href{https://github.com/}{\raisebox{-0.2\height}\faGithub\ \underline{https://github.com/vishalGiridelhi}}
+    \vspace{-8pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Guru Gobind Singh Indrprastha University}{Aug. 2015 -- Aug 2019}
+      {Bachelor of Technology(B.Tech) }{DELHI, State}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in,label={}]
+\small{\item{
+
+\textbf{Languages:} Java (17), SQL, Python, Angular \\
+
+\textbf{Backend:} Spring Boot, Spring WebFlux, Spring Security, Hibernate, GraphQL, REST APIs \\
+
+\textbf{Distributed Systems:} Google PubSub, Apache Kafka, Apache Camel, Event-Driven Architecture, Microservices, Resilience4j, DLQ, Retry/Replay \\
+
+\textbf{Cloud \& DevOps:} Kubernetes (AKS, GKE), Docker, Helm, Jenkins, Azure, Google Cloud Platform \\
+
+\textbf{Databases:} Couchbase, MySQL, PySQL, HBase\\
+
+\textbf{Monitoring:} Micrometer, New Relic, Splunk, Log4j2 \\
+
+\textbf{Tools:} Maven, Git, IntelliJ IDEA, VS Code
+
+}}
+\end{itemize}
+\vspace{-16pt}
+ 
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Publicis Sapient}{May 2025 -- Present}
+{Senior Associate Technology L1}{Gurugram, India}
+\resumeItemListStart
+
+\resumeItem{Technical owner for \textbf{10+ production microservices} powering Tesco's Tier-1 retail invoicing platform, supporting \textbf{20,000+ stores} and processing over \textbf{5K invoices/minute} (\textbf{50M+ invoices/year}).}
+
+\resumeItem{Architected high-throughput event-driven microservices using Java 17, Spring Boot 3, Apache Kafka, and Couchbase, increasing Kafka throughput by \textbf{2$\times$} while reducing API response time by \textbf{45\%} and overall latency by \textbf{25\%}.}
+
+\resumeItem{Designed resilient distributed systems with DLQ, Retry/Replay, and Resilience4j, reducing production incidents by \textbf{40\%} through fault-tolerant event-driven architecture.}
+
+\resumeItem{Led cloud-native deployments on Azure Kubernetes Service (AKS) using Docker, Helm, KEDA, HPA, and Jenkins CI/CD, reducing deployment time by \textbf{60\%}, maintaining \textbf{90\%+ test coverage}, and mentoring \textbf{2+ engineers}.}
+
+\resumeItemListEnd
+%-------------------------------------------------
+
+\resumeSubheading
+{Fiserv}{Feb 2022 -- May 2025}
+{Professional Software Engineer}{Noida, India}
+\resumeItemListStart
+
+\resumeItem{Developed merchant onboarding and billing microservices using Java, Spring Boot, Apache Kafka, and Apache Camel, supporting \textbf{1M+ merchant transactions} across the Clover POS platform.}
+
+\resumeItem{Migrated legacy billing applications to Kubernetes-based microservices on Google Kubernetes Engine (GKE), improving scalability, deployment reliability, and operational efficiency.}
+
+\resumeItem{Built high-performance reactive REST/GraphQL APIs using Spring WebFlux and designed event-driven integration workflows with Apache Camel, SendGrid, and automated PDF invoice generation.}
+
+\resumeItem{Optimized cloud-native services on Google Cloud through asynchronous processing, production monitoring, and CI/CD pipelines, ensuring high availability and reliable production releases.}
+\resumeItemListEnd
+
+%-------------------------------------------------
+\resumeSubheading
+{Infosys}{Nov 2019 -- Feb 2022}
+{System Engineer}{Mysuru, India}
+\resumeItemListStart
+
+\resumeItem{Developed Java, Spring Boot, Hibernate, and Apache Kafka microservices for India's GST platform, processing \textbf{1M+ tax reports/month} and serving \textbf{2M+ taxpayers}.}
+
+\resumeItem{Built reporting, notification, and database utility modules while optimizing SQL queries, resolving production incidents, and supporting enterprise-scale Agile releases.}
+
+\resumeItem{Received the \textbf{Infosys Star Award} for outstanding technical contributions, consistent delivery, and high-quality project execution.}
+
+\resumeItemListEnd
+\vspace{-16pt}
+
+%-----------ACHIEVEMENTS---------------
+\section{Achievements}
+\resumeItemListStart
+    \resumeItem{Received the \textbf{Infosys Star Award} for outstanding performance, technical contributions, and consistent delivery on critical projects.}
+    \resumeItem{Solved \textbf{500+} Data Structures and Algorithms problems on LeetCode, strengthening expertise in Graphs, Dynamic Programming, Trees, and System Design.}
+    \resumeItem{Google Cloud Platform Fundamentals}
+    \resumeItem{Oracle Certified Professional Java Programmer (if applicable)}
+    \resumeItem{Spring Boot \& Microservices Certification}
+\resumeItemListEnd
+
+
+\end{document}
